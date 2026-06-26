@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio Salvador Alvarez</title>
+    <meta
+      name="description"
+      content="Portfolio profesional de Salvador Alvarez: programacion, analisis de datos, certificaciones y proyectos realizados."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Inicio" data-i18n-aria="brandAria">
+        <span class="brand-mark">P</span>
+        <span>Portfolio</span>
+      </a>
+      <nav class="nav-links" aria-label="Secciones del portfolio" data-i18n-aria="navAria">
+        <a href="#habilidades" data-i18n="navSkills">Lenguajes</a>
+        <a href="#certificados" data-i18n="navCertificates">Titulos</a>
+        <a href="#idiomas" data-i18n="navLanguages">Idiomas</a>
+        <a href="#proyectos" data-i18n="navProjects">Proyectos</a>
+        <a href="#contacto" data-i18n="navContact">Contacto</a>
+      </nav>
+      <div class="header-actions" aria-label="Preferencias del sitio" data-i18n-aria="preferencesAria">
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Activar modo oscuro">
+          <span data-theme-label>Oscuro</span>
+        </button>
+        <button class="lang-button" type="button" data-language-toggle aria-label="Cambiar a ingles">EN</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero section">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">Programador web y analista de datos</p>
+          <h1><span data-i18n="heroTitlePrefix">Hola, soy</span> <span data-profile-name>Salvador Alvarez</span></h1>
+          <p class="hero-text" data-i18n="heroText">
+            Desarrollo sitios web y tambien trabajo con analisis de datos, visualización e informes.
+            Este portfolio reune mis lenguajes, formación, certificados y trabajos publicados.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#proyectos" data-i18n="viewProjects">Ver proyectos</a>
+            <a class="button secondary" href="#contacto" data-i18n="contactCta">Contactar</a>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="Resumen profesional" data-i18n-aria="summaryAria">
+          <div class="code-window">
+            <div class="window-controls" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <pre><code data-code-profile>const perfil = {
+  rol: "Programador y analista",
+  foco: "Web, datos e informes",
+  actitud: "Resolver con claridad",
+};</code></pre>
+          </div>
+          <div class="stats-grid">
+            <article>
+              <strong data-total-skills>13</strong>
+              <span data-i18n="statsSkills">Lenguajes y herramientas</span>
+            </article>
+            <article>
+              <strong data-total-certificates>7</strong>
+              <span data-i18n="statsCertificates">Titulos y cursos</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="habilidades" class="section">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="skillsEyebrow">Stack tecnico</p>
+          <h2 data-i18n="skillsTitle">Lenguajes que manejo</h2>
+        </div>
+        <div class="skills-grid" data-skills-list></div>
+      </section>
+
+      <section id="certificados" class="section alt-section">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="certificatesEyebrow">Formación</p>
+          <h2 data-i18n="certificatesTitle">Titulo y cursos</h2>
+        </div>
+        <div class="certificate-grid" data-certificates-list></div>
+      </section>
+
+      <section id="idiomas" class="section">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="languagesEyebrow">Idiomas y formacion complementaria</p>
+          <h2 data-i18n="languagesTitle">Comunicacion internacional</h2>
+        </div>
+        <div class="language-grid" data-language-list></div>
+      </section>
+
+      <section id="proyectos" class="section">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="projectsEyebrow">Trabajos realizados</p>
+          <h2 data-i18n="projectsTitle">Proyectos publicados</h2>
+        </div>
+        <div class="project-sections" data-projects-list></div>
+      </section>
+
+      <section id="contacto" class="section contact-section">
+        <div>
+          <p class="eyebrow" data-i18n="contactEyebrow">Contacto</p>
+          <h2 data-i18n="contactTitle">Hablemos de tu proximo proyecto</h2>
+          <p data-i18n="contactText">
+            Cambia estos datos por tu email, WhatsApp, LinkedIn o GitHub para que las personas
+            puedan encontrarte rapido.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:salvadoralvarez103@gmail.com">Email</a>
+          <a class="button secondary" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="button secondary" href="https://www.linkedin.com/in/salvador-alvarez-lopez-1b5a8b241" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>(c) <span data-current-year></span> <span data-profile-name>Salvador Alvarez</span></span>
+      <a href="#inicio" data-i18n="backTop">Volver arriba</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
