@@ -226,7 +226,7 @@ const translations = {
     projectsTitle: "Proyectos publicados",
     contactEyebrow: "Contacto",
     contactTitle: "Hablemos de tu proximo proyecto",
-    contactText: "Cambia estos datos por tu email, WhatsApp, LinkedIn o GitHub para que las personas puedan encontrarte rapido.",
+   
     backTop: "Volver arriba",
     viewCertificate: "Ver certificado",
     openSite: "Abrir sitio",
@@ -270,7 +270,7 @@ const translations = {
     projectsTitle: "Published projects",
     contactEyebrow: "Contact",
     contactTitle: "Let's talk about your next project",
-    contactText: "Replace these details with your email, WhatsApp, LinkedIn, or GitHub so people can reach you quickly.",
+    
     backTop: "Back to top",
     viewCertificate: "View certificate",
     openSite: "Open site",
