@@ -41,6 +41,12 @@ const profile = {
       url: "assets/certificados/coderhouse-tableau-flex.png",
     },
     {
+      title: { es: "Data Analytics", en: "Data Analytics" },
+      issuer: { es: "Coderhouse / Julio 2026", en: "Coderhouse / July 2026" },
+      image: "assets/certificados/coderhouse-data-analytics.png",
+      url: "assets/certificados/coderhouse-data-analytics.pdf",
+    },
+    {
       title: { es: "Data Visualization V8", en: "Data Visualization V8" },
       issuer: { es: "freeCodeCamp / Noviembre 2024", en: "freeCodeCamp / November 2024" },
       image: "assets/certificados/freecodecamp-data-visualization.png",
@@ -142,6 +148,17 @@ const profile = {
           tags: { es: ["Datos", "Visualizacion", "Netlify"], en: ["Data", "Visualization", "Netlify"] },
         },
         {
+          title: { es: "Dashboard MLB", en: "MLB dashboard" },
+          description: {
+            es: "Dashboard de analisis deportivo con filtros por division, equipo y jugador, mas metricas de rendimiento.",
+            en: "Sports analytics dashboard with filters by division, team, and player, plus performance metrics.",
+          },
+          url: "assets/proyectos/preview-mlb-data-dashboard.png",
+          image: "assets/proyectos/preview-mlb-data-dashboard.png",
+          tags: { es: ["Power BI", "Data Analytics", "Deportes"], en: ["Power BI", "Data Analytics", "Sports"] },
+          actionKey: "viewPreview",
+        },
+        {
           title: { es: "Informe interactivo", en: "Interactive report" },
           description: {
             es: "Proyecto web orientado a comunicar resultados de analisis de forma clara y accesible.",
@@ -214,6 +231,7 @@ const translations = {
     viewCertificate: "Ver certificado",
     openSite: "Abrir sitio",
     openFile: "Abrir archivo",
+    viewPreview: "Ver captura",
     certificateAlt: "Captura del certificado",
     projectAlt: "Captura del proyecto",
     enableDark: "Activar modo oscuro",
@@ -257,6 +275,7 @@ const translations = {
     viewCertificate: "View certificate",
     openSite: "Open site",
     openFile: "Open file",
+    viewPreview: "View preview",
     certificateAlt: "Certificate screenshot",
     projectAlt: "Project screenshot",
     enableDark: "Enable dark mode",
